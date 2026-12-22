@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28">
+  <defs>
+    <clipPath id="env">
+      <rect x="0" y="0" width="16" height="12" rx="1.4" />
+    </clipPath>
+  </defs>
+
+  <rect width="96" height="28" fill="#2A353D" />
+
+  <!-- Classic red Gmail envelope logo -->
+  <g transform="translate(11, 8)" clip-path="url(#env)">
+    <rect width="16" height="12" fill="#F5F5F5" />
+    <!-- Subtle inner flap triangle -->
+    <polygon points="0,12 8,6 16,12" fill="#EAEAEA" />
+    <!-- Left & right vertical bars -->
+    <rect x="0" y="0" width="2" height="12" fill="#E34133" />
+    <rect x="14" y="0" width="2" height="12" fill="#D23225" />
+    <!-- Dark fold creases -->
+    <polygon points="0,1.2 2,2.7 2,3.4 0,2.4" fill="#B92A1E" />
+    <polygon points="16,1.2 14,2.7 14,3.4 16,2.4" fill="#B92A1E" />
+    <!-- Top M ribbon -->
+    <polygon points="0,0 1.4,0 8,5.1 14.6,0 16,0 16,1.6 8,7.8 0,1.6" fill="#F04336" />
+  </g>
+
+  <text x="58" y="18" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#FFFFFF">EMAIL</text>
+</svg>

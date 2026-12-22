@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="28" viewBox="0 0 118 28">
+  <rect width="118" height="28" fill="#2A353D" />
+
+  <!-- LinkedIn brand logo -->
+  <g transform="translate(11, 6)">
+    <rect width="16" height="16" rx="2.5" fill="#0A66C2" />
+    <circle cx="4.6" cy="4.7" r="1.25" fill="#FFFFFF" />
+    <rect x="3.5" y="6.8" width="2.2" height="5.8" fill="#FFFFFF" />
+    <path d="M 7.2 6.8 H 9.3 V 7.6 C 9.7 7 10.4 6.6 11.4 6.6 C 13 6.6 13.8 7.7 13.8 9.5 V 12.6 H 11.6 V 9.9 C 11.6 9.1 11.2 8.5 10.4 8.5 C 9.7 8.5 9.4 9 9.4 9.9 V 12.6 H 7.2 Z" fill="#FFFFFF" />
+  </g>
+
+  <text x="70" y="18" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6" fill="#FFFFFF">LINKEDIN</text>
+</svg>

@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="310" viewBox="0 0 940 310">
+  <defs>
+    <linearGradient id="v1Slate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#313F4A" />
+      <stop offset="55%" stop-color="#27323B" />
+      <stop offset="100%" stop-color="#1E272E" />
+    </linearGradient>
+    <linearGradient id="v1Cyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22C6FF" />
+      <stop offset="55%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+    <linearGradient id="v1Silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="48%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <linearGradient id="v1Pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222C34" />
+      <stop offset="100%" stop-color="#182026" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="15" y="17" width="912" height="284" rx="26" fill="#0F172A" opacity="0.24" />
+  <rect x="12" y="10" width="912" height="284" rx="26" fill="#15BFFF" />
+  <rect x="17" y="15" width="902" height="274" rx="22" fill="#0F1419" />
+  <rect x="22" y="20" width="892" height="264" rx="18" fill="url(#v1Slate)" />
+
+  
+  <g fill="none" stroke="#475569" stroke-width="1.2" opacity="0.32">
+    <path d="M 22 62 L 46 62 L 62 46 L 130 46" />
+    <path d="M 22 248 L 52 248 L 68 264 L 250 264" />
+    <path d="M 914 52 L 888 52 L 872 36 L 770 36" />
+    <path d="M 914 252 L 884 252 L 868 268 L 748 268" />
+  </g>
+
+  
+  <rect x="50" y="38" width="290" height="32" rx="16" fill="#161E24" stroke="#15BFFF" stroke-width="1.8" />
+  <circle cx="70" cy="54" r="4.5" fill="#22C55E">
+    <animate attributeName="r" values="4.5;9" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.75;0" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="70" cy="54" r="4.5" fill="#22C55E" />
+  <text x="86" y="59" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#E2E8F0">OPEN TO REMOTE · EET</text>
+
+  
+  <text x="50" y="124" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="50" font-weight="900" letter-spacing="0.4" fill="#0F1419" stroke="#0F1419" stroke-width="7" stroke-linejoin="round">OLEKSII</text>
+  <text x="50" y="124" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="50" font-weight="900" letter-spacing="0.4" fill="url(#v1Silver)">OLEKSII</text>
+
+  <text x="50" y="174" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="50" font-weight="900" letter-spacing="0.4" fill="#0F1419" stroke="#0F1419" stroke-width="7" stroke-linejoin="round">KASHTANOV</text>
+  <text x="50" y="174" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="50" font-weight="900" letter-spacing="0.4" fill="url(#v1Silver)">KASHTANOV</text>
+
+  
+  <text x="50" y="209" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="20.5" font-weight="800" fill="#22C6FF">Senior PHP &amp; Full-Stack Engineer</text>
+  <text x="50" y="236" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15.5" font-weight="600" fill="#CBD5E1">B2B SaaS · Clean Arch · Applied AI</text>
+  <text x="50" y="263" font-family="Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#94A3B8">10+ YRS COMMERCIAL · DNIPRO, UA</text>
+
+  
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#0F1419" stroke-width="6">
+      <path d="M 580,101 L 550,63" />
+      <path d="M 580,131 L 550,131" />
+      <path d="M 580,161 L 550,199" />
+      <path d="M 706,101 L 736,63" />
+      <path d="M 706,131 L 736,131" />
+      <path d="M 706,161 L 736,199" />
+    </g>
+    <g stroke="#FFFFFF" stroke-width="2.4">
+      <path d="M 580,101 L 550,63" />
+      <path d="M 580,131 L 550,131" />
+      <path d="M 580,161 L 550,199" />
+      <path d="M 706,101 L 736,63" />
+      <path d="M 706,131 L 736,131" />
+      <path d="M 706,161 L 736,199" />
+    </g>
+  </g>
+
+  
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#15BFFF" stroke-width="10">
+      <path d="M 604,188 L 604,212 L 596,220 L 596,238" />
+      <path d="M 630,188 L 630,250" />
+      <path d="M 656,188 L 656,232" />
+      <path d="M 682,188 L 682,210 L 692,220 L 692,240" />
+    </g>
+    <g fill="#15BFFF">
+      <circle cx="596" cy="242" r="9" />
+      <circle cx="630" cy="254" r="9" />
+      <circle cx="656" cy="236" r="9" />
+      <circle cx="692" cy="244" r="9" />
+    </g>
+    <g stroke="#0F1419" stroke-width="6.5">
+      <path d="M 604,188 L 604,212 L 596,220 L 596,238" />
+      <path d="M 630,188 L 630,250" />
+      <path d="M 656,188 L 656,232" />
+      <path d="M 682,188 L 682,210 L 692,220 L 692,240" />
+    </g>
+    <g fill="#0F1419">
+      <circle cx="596" cy="242" r="7" />
+      <circle cx="630" cy="254" r="7" />
+      <circle cx="656" cy="236" r="7" />
+      <circle cx="692" cy="244" r="7" />
+    </g>
+    <g stroke="#FFFFFF" stroke-width="2.2">
+      <path d="M 604,188 L 604,212 L 596,220 L 596,238" />
+      <path d="M 630,188 L 630,250" />
+      <path d="M 656,188 L 656,232" />
+      <path d="M 682,188 L 682,210 L 692,220 L 692,240" />
+    </g>
+    <g fill="#0369A1" stroke="#FFFFFF" stroke-width="2">
+      <circle cx="596" cy="242" r="4.5" />
+      <circle cx="630" cy="254" r="4.5" />
+      <circle cx="656" cy="236" r="4.5" />
+      <circle cx="692" cy="244" r="4.5" />
+    </g>
+  </g>
+
+  
+  <g fill="#22C6FF">
+    <circle r="3.6"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 580,101 L 550,63" /></circle>
+    <circle r="3.6"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 550,131 L 580,131" /></circle>
+    <circle r="3.6"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 580,161 L 550,199" /></circle>
+    <circle r="3.6"><animateMotion dur="2.8s" repeatCount="indefinite" path="M 706,101 L 736,63" /></circle>
+    <circle r="3.6"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 736,131 L 706,131" /></circle>
+    <circle r="3.6"><animateMotion dur="3.2s" repeatCount="indefinite" path="M 706,161 L 736,199" /></circle>
+    <circle r="2.8" fill="#FFFFFF"><animateMotion dur="2.4s" repeatCount="indefinite" path="M 630,188 L 630,254" /></circle>
+    <circle r="2.8" fill="#FFFFFF"><animateMotion dur="2.9s" repeatCount="indefinite" path="M 682,188 L 682,210 L 692,220 L 692,244" /></circle>
+  </g>
+
+  
+  <rect x="576" y="70" width="134" height="122" rx="24" fill="#15BFFF" />
+  <rect x="581" y="75" width="124" height="112" rx="20" fill="#0F1419" />
+  <rect x="586" y="80" width="114" height="102" rx="16" fill="url(#v1Cyan)" />
+
+  <g fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.6" stroke-linecap="round">
+    <path d="M 586,96 L 604,96 L 610,90" />
+    <path d="M 700,96 L 682,96 L 676,90" />
+    <path d="M 586,166 L 604,166 L 610,172" />
+    <path d="M 700,166 L 682,166 L 676,172" />
+  </g>
+  <g fill="#0369A1" stroke="#FFFFFF" stroke-width="1.6" opacity="0.88">
+    <circle cx="612" cy="88" r="2.8" />
+    <circle cx="674" cy="88" r="2.8" />
+    <circle cx="612" cy="174" r="2.8" />
+    <circle cx="674" cy="174" r="2.8" />
+  </g>
+
+  
+  <text x="643" y="136" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="38" font-weight="900" fill="#0F1419" stroke="#0F1419" stroke-width="7" stroke-linejoin="round">PHP</text>
+  <text x="643" y="136" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="38" font-weight="900" fill="url(#v1Silver)">PHP</text>
+  <text x="643" y="160" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E0F2FE" letter-spacing="0.6">CORE · 8.4</text>
+
+  
+  <g fill="url(#v1Pill)" stroke="#0F1419" stroke-width="5">
+    <rect x="432" y="44" width="118" height="38" rx="11" />
+    <rect x="432" y="112" width="118" height="38" rx="11" />
+    <rect x="432" y="180" width="118" height="38" rx="11" />
+    <rect x="736" y="44" width="152" height="38" rx="11" />
+    <rect x="736" y="112" width="152" height="38" rx="11" />
+    <rect x="736" y="180" width="152" height="38" rx="11" />
+  </g>
+  <g fill="none" stroke="#15BFFF" stroke-width="2">
+    <rect x="432" y="44" width="118" height="38" rx="11" />
+    <rect x="432" y="112" width="118" height="38" rx="11" />
+    <rect x="432" y="180" width="118" height="38" rx="11" />
+    <rect x="736" y="44" width="152" height="38" rx="11" />
+    <rect x="736" y="112" width="152" height="38" rx="11" />
+    <rect x="736" y="180" width="152" height="38" rx="11" />
+  </g>
+
+  <text x="491" y="68" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="700" fill="#F8FAFC">SYMFONY</text>
+  <text x="491" y="136" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="700" fill="#F8FAFC">LARAVEL</text>
+  <text x="491" y="204" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="700" fill="#F8FAFC">VUE.JS</text>
+  <text x="812" y="68" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="700" fill="#F8FAFC">POSTGRES</text>
+  <text x="812" y="136" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">REDIS · DOCKER</text>
+  <text x="812" y="204" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#F8FAFC">CLAUDE &amp; MCP</text>
+</svg>
